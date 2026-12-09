@@ -7,7 +7,8 @@ Live ship-tracking dashboard built with Python, Plotly Dash and pandas, using st
 - Eastbound/westbound transit counts at virtual gate lines
 - Anchorage congestion and waiting times, STS transfer candidates, bunkering operations, AIS signal gaps
 
-![Dashboard](dashboard.png)
+![Uploading ShipTrackingDashboard.png…]()
+
 
 ## Run it
 Open `ship_tracking_dashboard.ipynb` in Jupyter, set `CONTACT` in CELL 2, and run all cells. Then open http://127.0.0.1:8050.
