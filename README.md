@@ -14,5 +14,4 @@ Live ship-tracking dashboard built with Python, Plotly Dash and pandas, using st
 
 Source code available on request. I am happy to walk through it or demo the live dashboard 
 
-Regards,
-Collin
+~ Collin
